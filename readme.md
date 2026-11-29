@@ -2,7 +2,7 @@
 稳定版存档：<https://github.com/rnamoy/chrome_installer/releases>
 
 最后检测更新时间
-2026-11-29 01:58:28 (UTC-4)
+2026-11-29 11:25:20 (UTC-4)
 
 
 ## 目录
@@ -52,14 +52,14 @@
 **下载链接**：[https://dl.google.com/release2/chrome/jufzdqd2gqxynqkp7pnm5zskxy_160.0.8171.0/160.0.8171.0_chrome_installer_uncompressed.exe](https://dl.google.com/release2/chrome/jufzdqd2gqxynqkp7pnm5zskxy_160.0.8171.0/160.0.8171.0_chrome_installer_uncompressed.exe)  
 
 ## win canary x86
-**最新版本**：160.0.8190.0  
-**文件大小**：426.54 MB  
-**校验值（Sha256）**：034a731b5ff718303a6ac0254b72828cc77d82cf5d4be050a8ac20ee25ecad1e  
-**下载链接**：[https://dl.google.com/release2/chrome/adccxabxc7bp2sln5pinyplwfnfq_160.0.8190.0/160.0.8190.0_chrome_installer_uncompressed.exe](https://dl.google.com/release2/chrome/adccxabxc7bp2sln5pinyplwfnfq_160.0.8190.0/160.0.8190.0_chrome_installer_uncompressed.exe)  
+**最新版本**：160.0.8191.0  
+**文件大小**：425.54 MB  
+**校验值（Sha256）**：6d8a72c8445a53d3419471c98c76fedf9c11a4b9a26d516f0e223d95d9fba63c  
+**下载链接**：[https://dl.google.com/release2/chrome/ad2v6ljazmyvwlkigx7qmosqin6a_160.0.8191.0/160.0.8191.0_chrome_installer_uncompressed.exe](https://dl.google.com/release2/chrome/ad2v6ljazmyvwlkigx7qmosqin6a_160.0.8191.0/160.0.8191.0_chrome_installer_uncompressed.exe)  
 
 ## win canary x64
-**最新版本**：160.0.8190.0  
-**文件大小**：518.91 MB  
-**校验值（Sha256）**：7df48895249ac52f06bf464e43506aede9cfb104621467f38c956ed2bbd7bb38  
-**下载链接**：[https://dl.google.com/release2/chrome/adcjsmxbiq5qamlhuyw4vmodxpfa_160.0.8190.0/160.0.8190.0_chrome_installer_uncompressed.exe](https://dl.google.com/release2/chrome/adcjsmxbiq5qamlhuyw4vmodxpfa_160.0.8190.0/160.0.8190.0_chrome_installer_uncompressed.exe)  
+**最新版本**：160.0.8191.0  
+**文件大小**：517.86 MB  
+**校验值（Sha256）**：f372ec978f2ff1f8999f8b786ecf6744dd54732a75c3c2a4b62a416f5225b239  
+**下载链接**：[https://dl.google.com/release2/chrome/hrdtodbd26vmnr4hrgpecgqvbi_160.0.8191.0/160.0.8191.0_chrome_installer_uncompressed.exe](https://dl.google.com/release2/chrome/hrdtodbd26vmnr4hrgpecgqvbi_160.0.8191.0/160.0.8191.0_chrome_installer_uncompressed.exe)  
 
