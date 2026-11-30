@@ -2,7 +2,7 @@
 稳定版存档：<https://github.com/rnamoy/chrome_installer/releases>
 
 最后检测更新时间
-2026-11-29 19:45:05 (UTC-4)
+2026-11-30 02:38:37 (UTC-4)
 
 
 ## 目录
